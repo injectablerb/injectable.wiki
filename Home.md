@@ -93,6 +93,7 @@ class AddPlayerToTeamRoster
     player_must_exist!
     team_must_exist!
     team_must_accept_players!
+
     team.add_to_roster(player)
   end
  
@@ -113,6 +114,7 @@ class AddPlayerToTeamRoster
   def team_must_exist!
     team.present? or raise TeamNotFoundException
   end
+
   def team_must_accept_player!
     team.accepts_players? or raise FullTeamException
   end
